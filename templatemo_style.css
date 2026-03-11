@@ -1,0 +1,36 @@
+body {
+	margin: 0;
+	padding: 0;
+	line-height: 1.5em;
+	font-family: Verdana, Arial, san-serif;
+	font-size: 11px;
+	color: #fff;
+	background: #fff;
+}
+
+a:link, a:visited { 
+	color: #F1A5D5; 
+	text-decoration: underline; 
+} 
+
+a:active, a:hover { 
+	color: #FFFF00; 
+	text-decoration:none; 
+}
+
+h1 {
+	margin: 0px;
+	padding: 10px 0 20px 0;
+	font-size: 24px;
+	color: #ffffff;
+	font-weight: normal;
+}
+
+h2 {
+	margin: 0 0 20px 0;
+	padding: 10px 0 10px 15px;
+	font-size: 24px;
+	color: #ffffff;
+	font-weight: normal;
+	background-color: #440522;
+}
